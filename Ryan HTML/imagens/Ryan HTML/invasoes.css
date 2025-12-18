@@ -1,0 +1,208 @@
+/* Fonte Poppins */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f172a;
+    color: #e5e7eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #e5e7eb;
+    background-color: #020617;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: 1px solid #134e4a;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #0f766e;
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* BANNER TOPO */
+.banner {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Imagem do banner */
+.banner-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* Overlay escuro */
+.banner::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+/* Texto sobre o banner */
+.home-content {
+    position: relative;
+    text-align: center;
+    z-index: 3;
+    color: #ffffff;
+}
+
+.home-content h1 {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.home-content h2 {
+    margin: 10px 0 15px;
+    font-weight: 400;
+    color: #a7f3d0;
+}
+
+.impacto {
+    font-size: 18px;
+    font-style: italic;
+    color: #fde68a;
+}
+
+/* section */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h3 {
+    color: #5eead4;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: #020617;
+    border: 1px solid #134e4a;
+    border-radius: 12px;
+    padding: 25px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* IMAGEM DO CARD */
+.card-img {
+    width: 100%;
+    height: 220px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 2px dashed #67e8f9;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #134e4a;
+    padding: 12px;
+}
+
+th {
+    background-color: #0f766e;
+}
+
+/* LISTA */
+ul li {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #020617;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* CARDS DA SECTION "COMO OCORRE A INVASÃO" */
+.invasao-cards {
+    display: flex;
+    flex-direction: column; /* um embaixo do outro */
+    gap: 30px; /* espaço entre os cards */
+}
+
+.invasao-card {
+    width: 100%;
+    max-width: 1000px; /* quase toda a largura */
+    margin: 0 auto; /* centraliza e cria espaço lateral */
+}
+
+.invasao-item {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.invasao-titulo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #67e8f9;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    border-left: 4px solid #0f766e;
+}
+
+.subtitulo-protecao {
+    color: #fde68a;
+    font-size: 18px;
+    margin-bottom: 30px;
+    font-style: italic;
+}

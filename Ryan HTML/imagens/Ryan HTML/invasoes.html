@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Como Hackers Invadem Sistemas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="invasoes.css">
+</head>
+<body>
+
+<header class="home" id="home">
+
+  
+    <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#invasao">Como ocorre a invasão?</a>
+        <a href="#ferramentas">Ferramentas comuns entre os hackers</a>
+        <a href="#protecao">Proteção do sistema</a>
+        <a href="#caso">Caso real</a>
+    </nav>
+
+  
+    <div class="banner">
+        <img src="imagens/cybersegurança.jpg" alt="Banner de Cibersegurança" class="banner-img">
+
+        <div class="home-content">
+            <h1>Como Hackers Invadem Sistemas</h1>
+            <h2>Métodos Mais Comuns e Como se Proteger</h2>
+            <p class="impacto">
+                Entenda como os ataques acontecem e aprenda a proteger seus dados
+            </p>
+        </div>
+    </div>
+
+</header>
+
+
+<section id="invasao" class="invasao">
+    <h3>🔍 Como ocorre a invasão?</h3>
+
+    <div class="cards invasao-cards">
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Scanning</h4>
+            <div class="card invasao-card">
+                <img src="imagens/scanning.jpg" width="940" height="250">
+                <p>
+                    Scanning é o processo de mapear redes, sistemas e serviços para encontrar possíveis pontos fracos. Nessa fase, o invasor busca informações como endereços IP ativos, portas abertas e serviços em execução, que podem ser explorados posteriormente. É essencialmente a “fase de reconhecimento” de um ataque, permitindo que o criminoso saiba exatamente onde atacar.
+                    <br><br>
+                    Ferramentas como Nmap ou Masscan são comuns nessa etapa. Embora o scanning por si só não cause dano, ele é o primeiro passo para ataques mais sérios, pois revela o “mapa” da rede ou sistema alvo.
+                </p>
+                <p><strong>Exemplo:</strong> descobrir portas abertas.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">SQL Injection</h4>
+            <div class="card invasao-card">
+                <img src="imagens/SQL Injection.jpg" width="900" height="250">
+                <p>
+                    SQL Injection é uma técnica de ataque que explora falhas na validação de dados de entrada em aplicações que usam bancos de dados. O atacante insere comandos SQL maliciosos em campos como formulários ou URLs, fazendo com que o sistema execute comandos não autorizados.
+                    <br><br>
+                    Com esse tipo de ataque, é possível acessar, modificar ou excluir dados sensíveis, como senhas e informações pessoais, e em casos graves, obter controle total do banco de dados.
+                </p>
+                <p><strong>Exemplo:</strong> acessar banco sem senha.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">XSS</h4>
+            <div class="card invasao-card">
+                <img src="imagens/XSS.jpg" width="900" height="300">
+                <p>
+                    XSS é uma vulnerabilidade que permite a um atacante injetar scripts maliciosos (geralmente em JavaScript) em páginas web vistas por outros usuários. Esses scripts são executados no navegador da vítima, sem que ela perceba.
+                    <br><br>
+                    Esse ataque pode roubar cookies de sessão, redirecionar usuários para sites falsos ou executar ações em nome da vítima, comprometendo a segurança e a privacidade.
+                </p>
+                <p><strong>Exemplo:</strong> roubo de cookies.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Engenharia Social</h4>
+            <div class="card invasao-card">
+                <img src="imagens/engenharia social.jpg" width="900" height="250">
+                <p>
+                    Engenharia social é uma técnica que explora o comportamento humano em vez de falhas técnicas. O atacante manipula pessoas para que revelem informações confidenciais, como senhas ou dados internos, fingindo ser alguém confiável.
+                    <br><br>
+                    Ela pode ocorrer por e‑mails, telefonemas, mensagens ou até pessoalmente, e é muito eficaz porque se aproveita da confiança, medo ou curiosidade das vítimas.
+                </p>
+                <p><strong>Exemplo:</strong> falso suporte.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Força Bruta</h4>
+            <div class="card invasao-card">
+                <img src="imagens/força bruta.jpg" width="900" height="250">
+                <p>
+                    O ataque de força bruta consiste em tentar diversas combinações de senhas ou credenciais até encontrar a correta. Isso pode ser feito manualmente ou, mais comumente, por ferramentas automatizadas.
+                    <br><br>
+                    Esse tipo de ataque é eficaz contra senhas fracas e sistemas sem proteção adequada, como limites de tentativas ou autenticação multifator.
+                </p>
+                <p><strong>Exemplo:</strong> milhares de combinações.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Phishing</h4>
+            <div class="card invasao-card">
+                <img src="imagens/phishing.jpg" width="900" height="250">
+                <p>
+                    Phishing é um ataque que usa mensagens falsas, geralmente por e‑mail ou redes sociais, para enganar usuários e levá-los a fornecer informações sensíveis. Essas mensagens imitam comunicações legítimas de bancos, empresas ou serviços conhecidos.
+                    <br><br>
+                    Ao clicar em links falsos ou preencher formulários fraudulentos, a vítima entrega seus dados diretamente ao atacante, podendo sofrer fraudes financeiras ou roubo de identidade.
+                </p>
+                <p><strong>Exemplo:</strong> site falso de banco.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Ransomware</h4>
+            <div class="card invasao-card">
+               <img src="imagens/ransomware.jpg" width="900" height="250">
+                <p>
+                    Ransomware é um tipo de malware que criptografa os arquivos da vítima e exige um pagamento (resgate) para liberar o acesso. Ele pode se espalhar por e‑mails maliciosos, downloads infectados ou falhas de segurança.
+                    <br><br>
+                    Esse tipo de ataque pode causar grandes prejuízos financeiros e operacionais, especialmente em empresas e instituições, e nem sempre o pagamento garante a recuperação dos dados.
+                </p>
+                <p><strong>Exemplo:</strong> WannaCry.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Ataques a APIs</h4>
+            <div class="card invasao-card">
+                <img src="imagens/APIs.jpg" width="900" height="250">
+                <p>
+                    Ataques a APIs exploram falhas de autenticação, autorização ou validação de dados em interfaces de programação. Como APIs conectam sistemas e serviços, elas se tornam alvos valiosos para atacantes.
+                    <br><br>
+                    Esses ataques podem resultar em vazamento de dados, acesso não autorizado a funcionalidades e comprometimento de sistemas integrados.
+                </p>
+                <p><strong>Exemplo:</strong> vazamento de dados.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Vulnerabilidades CVE</h4>
+            <div class="card invasao-card">
+                <img src="imagens/CVE.jpg" width="900" height="250">
+                <p>
+                    CVE (Common Vulnerabilities and Exposures) é um sistema que cataloga falhas de segurança conhecidas em softwares e hardwares. Cada vulnerabilidade recebe um identificador único, facilitando sua divulgação e correção.
+                    <br><br>
+                    Atacantes frequentemente exploram CVEs não corrigidas, enquanto equipes de segurança usam essas informações para aplicar atualizações e reduzir riscos.
+                </p>
+                <p><strong>Exemplo:</strong> CVE-2021-44228.</p>
+            </div>
+        </div>
+
+        <div class="invasao-item">
+            <h4 class="invasao-titulo">Exploits automatizados</h4>
+            <div class="card invasao-card">
+                <img src="imagens/exploits.jpg" width="900" height="250">
+                <p>
+                    Exploits automatizados são ferramentas ou scripts que exploram vulnerabilidades de forma automática, sem necessidade de grande conhecimento técnico por parte do atacante. Eles podem atacar múltiplos sistemas rapidamente.
+                    <br><br>
+                    Esse tipo de exploit aumenta a escala e a velocidade dos ataques, tornando sistemas desatualizados especialmente vulneráveis.
+                </p>
+                <p><strong>Exemplo:</strong> Metasploit modules.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="ferramentas">
+    <h3>Ferramentas Usadas por Hackers</h3>
+
+    <table>
+        <tr>
+            <th>Ferramenta</th>
+            <th>Para que serve</th>
+            <th>Como ajuda no ataque</th>
+            <th>Defesa</th>
+        </tr>
+        <tr>
+            <td>Nmap</td>
+            <td>Varredura de portas</td>
+            <td>Descobre serviços</td>
+            <td>Firewall</td>
+        </tr>
+        <tr>
+            <td>Burp Suite</td>
+            <td>Testes web</td>
+            <td>Intercepta dados</td>
+            <td>Validações</td>
+        </tr>
+        <tr>
+            <td>Metasploit</td>
+            <td>Exploração</td>
+            <td>Automatiza ataques</td>
+            <td>Atualizações</td>
+        </tr>
+        <tr>
+            <td>Kali Linux</td>
+            <td>Sistema para testes de penetração</td>
+            <td>Centraliza ferramentas</td>
+            <td>Usar apenas em ambientes seguros</td>
+        </tr>
+        <tr>
+            <td>Wireshark</td>
+            <td>Análise de tráfego</td>
+            <td>Captura dados da rede</td>
+            <td>Criptografia e VPN</td>
+        </tr>
+        <tr>
+            <td>Hydra</td>
+            <td>Ataques de força bruta</td>
+            <td>Tenta senhas automaticamente</td>
+            <td>Senhas fortes e MFA</td>
+        </tr>
+    </table>
+</section>
+
+<section id="protecao">
+    <h3>🛡️ Proteção do Sistema</h3>
+    <h4 class="subtitulo-protecao">Como devo agir?</h4>
+
+    <div class="cards invasao-cards">
+
+        <div class="card">
+            <h4>Aplicar Updates</h4>
+            <p>
+                Manter sistemas, aplicativos e servidores atualizados é essencial para a segurança.
+                Atualizações corrigem falhas conhecidas (CVE) que hackers exploram para invadir sistemas.
+                Sistemas desatualizados são um dos principais alvos de ataques.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>MFA (Autenticação de Dois Fatores)</h4>
+            <p>
+                O MFA adiciona uma camada extra de segurança além da senha, como um código enviado
+                para o celular ou aplicativo autenticador. Mesmo que a senha seja roubada,
+                o invasor não conseguirá acessar o sistema.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Firewalls</h4>
+            <p>
+                Firewalls controlam o tráfego de entrada e saída da rede, bloqueando acessos
+                não autorizados. Eles ajudam a impedir ataques, como varredura de portas
+                e tentativas de acesso indevido.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Senhas Fortes</h4>
+            <p>
+                Utilizar senhas longas, complexas e únicas reduz drasticamente o risco de ataques
+                de força bruta. Evite reutilizar senhas e prefira gerenciadores de senhas
+                para armazená-las com segurança.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Criptografia</h4>
+            <p>
+                A criptografia protege dados sensíveis, tornando-os ilegíveis para pessoas
+                não autorizadas. Ela é essencial para proteger informações armazenadas
+                e dados transmitidos pela rede.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Limitar Portas Abertas</h4>
+            <p>
+                Manter apenas as portas realmente necessárias abertas reduz a superfície de ataque.
+                Portas abertas sem necessidade podem ser exploradas por scanners
+                e ferramentas automatizadas.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Validações no Back-end</h4>
+            <p>
+                Validar dados no servidor impede ataques como SQL Injection e XSS.
+                Nunca confie apenas na validação do front-end, pois ela pode ser facilmente
+                burlada por atacantes.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Uso de Prepared Statements</h4>
+            <p>
+                Prepared Statements evitam que comandos SQL maliciosos sejam executados,
+                separando os dados da lógica da consulta. Essa prática é fundamental
+                para proteger bancos de dados contra SQL Injection.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Backup Frequente</h4>
+            <p>
+                Backups regulares garantem a recuperação de dados em casos de ataques,
+                falhas ou ransomware. O ideal é manter cópias em locais diferentes
+                e testar periodicamente a restauração.
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>Políticas de Acesso</h4>
+            <p>
+                Definir quem pode acessar cada recurso reduz riscos internos e externos.
+                Usuários devem ter apenas as permissões necessárias para suas funções,
+                seguindo o princípio do menor privilégio.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="caso">
+    <h3> Caso de Phishing</h3>
+    <p>
+       Ferramentas de IA alimentam
+golpe de phishing no Brasil
+    </p>
+    <br><br>
+    <p>Pesquisadores de segurança cibernética estão chamando a atenção para uma
+nova campanha que utiliza ferramentas legítimas de criação de sites com
+inteligência artificial (IA) generativa, como DeepSite AI e BlackBox AI, para criar
+páginas de phishing falsas que imitam agências governamentais brasileiras, como
+parte de uma campanha com motivação financeira.
+<br><br>
+A atividade envolve a criação de sites falsos que imitam o Departamento de
+Trânsito e o Ministério da Educação do Brasil, enganando usuários desavisados
+para que façam pagamentos indevidos por meio do sistema de pagamentos PIX
+do país, afirmou a Zscaler ThreatLabz.
+<br><br>
+Esses sites fraudulentos são impulsionados artificialmente por meio de técnicas de
+manipulação de mecanismos de busca (SEO) para aumentar sua visibilidade,
+elevando assim a probabilidade de sucesso do ataque.
+<br><br>
+"A análise do código-fonte revela assinaturas de ferramentas de IA generativa,
+como comentários excessivamente explicativos destinados a orientar os
+desenvolvedores, elementos não funcionais que normalmente funcionariam em
+um site autêntico e tendências como o estilo TailwindCSS, que é diferente dos kits
+de phishing tradicionais usados por agentes maliciosos", disseram Jagadeeswar
+Ramanukolanu, Kartik Dixit e Yesenia Barajas, da Zscaler .
+<br><br>
+O objetivo final dos ataques é distribuir formulários falsos que coletam
+informações pessoais sensíveis, incluindo números do Cadastro de Pessoas Físicas
+(CPF), números de identificação fiscal brasileiros, endereços residenciais, e
+convencer as vítimas a fazer um pagamento único de 87,40 reais (US$ 16) aos
+criminosos via PIX, sob o pretexto de realizar um exame psicométrico e médico ou
+de garantir uma oferta de emprego.
+<br><br>
+Para aumentar ainda mais a legitimidade da campanha, as páginas de phishing
+são projetadas para coletar dados em etapas, solicitando progressivamente
+informações adicionais da vítima, imitando o comportamento de sites autênticos.
+Os números de CPF coletados também são validados no servidor por meio de uma
+API criada pelo agente malicioso.
+<br><br>
+"O domínio da API identificado durante a análise está registrado pelo agente da
+ameaça", afirmou a Zscaler. "A API recupera dados associados ao número do CPF
+e preenche automaticamente a página de phishing com informações vinculadas
+ao CPF."
+<br><br>
+Dito isso, a empresa observou que é possível que os atacantes tenham obtido
+números de CPF e detalhes do usuário por meio de violações de dados ou
+explorando APIs expostas publicamente com uma chave de autenticação e, em
+seguida, usado as informações para aumentar a credibilidade de suas tentativas
+de phishing.
+<br><br>
+"Embora essas campanhas de phishing estejam atualmente roubando quantias
+relativamente pequenas de dinheiro das vítimas, ataques semelhantes podem ser
+usados para causar danos muito maiores", observou a Zscaler.
+</p> <br><br>
+
+<h3> Vulnerabilidades Exploradas</h3>
+
+<br><br>
+A principal vulnerabilidade explorada nesse golpe foi a engenharia social, reforçada pelo uso de ferramentas de IA generativa e pela confiança dos usuários em sites que aparentam ser oficiais. Não houve uma falha técnica direta nos sistemas do governo, mas sim a exploração do comportamento humano e de fragilidades no ecossistema digital.
+
+Os criminosos criaram páginas falsas muito semelhantes às de órgãos públicos brasileiros, como o Detran e o MEC, o que facilitou o engano. Além disso, esses sites foram artificialmente bem posicionados nos mecanismos de busca (SEO), aumentando a sensação de legitimidade.
+
+Outro ponto crítico foi o uso indevido de dados pessoais, especialmente números de CPF obtidos a partir de vazamentos de dados ou de APIs mal protegidas. A validação desses dados em tempo real fez com que o golpe parecesse ainda mais real.
+
+Por fim, os atacantes se aproveitaram da confiança excessiva no PIX, um meio de pagamento rápido e popular, levando as vítimas a realizarem transferências sem verificar corretamente a legitimidade do destinatário.
+
+
+<br><br>
+ <h3>Impacto Causado</h3>
+<br><br>
+O impacto do ataque pode ser observado em três pontos principais.
+
+No aspecto financeiro, as vítimas realizaram pagamentos indevidos via PIX, geralmente no valor de R$ 87,40. Apesar de parecer um valor "baixo", o golpe se torna lucrativo ao atingir um grande número de pessoas.
+
+Em relação à privacidade e segurança da informação, houve a coleta de dados pessoais sensíveis, como CPF, endereço e informações cadastrais. Esses dados podem ser reutilizados em outros golpes, fraudes financeiras ou até em casos de roubo de identidade.
+
+E no nível institucional, esse tipo de ataque prejudica a confiança da população nos serviços digitais do governo e em sistemas amplamente utilizados, como o PIX, além de causar danos à reputação de instituições públicas legítimas.
+
+<br><br>
+<h3>Como Poderia Ter Sido Evitado?</h3>
+<br><br>
+A prevenção desse tipo de ataque depende de uma combinação de ações técnicas, institucionais e educacionais.
+
+Do ponto de vista técnico, seria essencial um monitoramento mais ativo de sites fraudulentos, com derrubada rápida de domínios falsos. APIs públicas também precisam de maior proteção, com autenticação forte, limitação de acessos e auditorias constantes. Além disso, mecanismos de busca devem aplicar filtros mais rigorosos para identificar páginas que imitam órgãos governamentais.
+
+No âmbito institucional, campanhas oficiais poderiam alertar a população de forma clara que órgãos públicos não realizam cobranças desse tipo via PIX fora de canais oficiais. A padronização e divulgação dos domínios governamentais legítimos, como os que terminam em .gov.br, também ajudam a reduzir o risco.
+
+Por fim, a educação do usuário é fundamental. Ensinar as pessoas a verificar URLs, desconfiar de cobranças urgentes e evitar fornecer CPF ou dados pessoais em sites desconhecidos pode reduzir significativamente o sucesso desse tipo de golpe.
+</section>
+
+<section id="conclusao">
+    <h3>Conclusão</h3>
+    <p>
+        Ao longo deste conteúdo, foi possível compreender que os ataques cibernéticos não ocorrem de forma aleatória, mas seguem padrões bem definidos que envolvem falhas técnicas, vulnerabilidades conhecidas e, principalmente, o fator humano. Técnicas como scanning, SQL Injection, XSS, força bruta, phishing e ransomware mostram que qualquer sistema mal configurado ou usuário desatento pode se tornar um alvo.
+        <br><br>
+        Também ficou evidente que os hackers utilizam ferramentas especializadas para automatizar e ampliar seus ataques, explorando desde portas abertas até aplicações web e credenciais fracas. No entanto, o uso dessas ferramentas só se torna eficaz quando medidas básicas de segurança não são adotadas.
+        <br><br>
+        A seção de proteção do sistema demonstra que a segurança da informação depende de boas práticas contínuas, como manter sistemas atualizados, utilizar autenticação de dois fatores, aplicar validações no back-end, usar criptografia, realizar backups frequentes e definir políticas de acesso adequadas. Essas ações reduzem significativamente as chances de sucesso de um ataque.
+        <br><br>
+        O caso real apresentado reforça que, mesmo sem falhas técnicas diretas, ataques podem ocorrer por meio da engenharia social, potencializada pelo uso de inteligência artificial. A criação de sites falsos que imitam órgãos governamentais e a exploração da confiança dos usuários mostram que a conscientização é tão importante quanto a tecnologia.
+        <br><br>
+        Portanto, a cibersegurança deve ser vista como uma responsabilidade compartilhada entre desenvolvedores, instituições e usuários. Investir em prevenção, educação digital e boas práticas de segurança é essencial para reduzir riscos, proteger dados sensíveis e garantir a confiança nos sistemas e serviços digitais.
+    </p>
+</section>
+
+
+<footer>
+    © 2025 — Site da DEV :3 sobre Cibersegurança 
+</footer>
+
+</body>
+</html>
